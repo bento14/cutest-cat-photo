@@ -1,6 +1,11 @@
 # Cutest Cat Photo — Milo
 
-Entry for the Make.fun **Cutest Cat Photo Contest**
+[![make.fun · u-mfnakmal-cutest-cat-photo-contest-a8f65d39](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![rank](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/bento14/cutest-cat-photo/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+[![reward](https://make.fun/badge/u-mfnakmal-cutest-cat-photo-contest-a8f65d39/bento14/cutest-cat-photo/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
+
+Entry for the Make.fun **Cutest Cat Photo Contest** — see the bounty on
+[make.fun](https://make.fun/bounty/u-mfnakmal-cutest-cat-photo-contest-a8f65d39)
 (`u-mfnakmal-cutest-cat-photo-contest-a8f65d39`).
 
 ## What it is
@@ -23,6 +28,10 @@ node main.ts
 ```
 
 Output: 900×900 PNG, ~34 KB (gate: ≤ 1 MiB, ≤ 1024×1024).
+
+## Referral
+
+Made with [make.fun](https://make.fun/r/hx3wt2av) — referral code `hx3wt2av`.
 
 ## License
 
